@@ -26,7 +26,7 @@ export default function FileUploader(){
         setUploadProgress(0)
 
         try{
-            await axios.post(BACKEND_URL, formData , {
+            await axios.post(`${BACKEND_URL}/upload/upload-image`, formData , {
                 headers:{
                     'Content-Type':'multipart/form-data'
                 },
