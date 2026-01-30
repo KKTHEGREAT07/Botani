@@ -9,7 +9,8 @@ const FRONTEND_URL = process.env.FRONTEND_URL
 
 const corsOptions = {
     origin: FRONTEND_URL,
-    methods: '*'
+    methods: "*",
+    allowedHeaders: ['Content-Type', 'Authorization']
 }
 
 const app = express()

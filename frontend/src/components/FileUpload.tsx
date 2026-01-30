@@ -34,7 +34,7 @@ export default function FileUploader(){
                     const percentCompleted = progressEvent.total ? Math.round((progressEvent.loaded*100)/progressEvent.total):0
                     setUploadProgress(percentCompleted)
                 },
-            })
+            }).then((res)=>{console.log(res.data)})
 
             setStatus("success")
             setUploadProgress(100)
