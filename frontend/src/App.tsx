@@ -1,14 +1,23 @@
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom"
 import FileUploader from "./components/FileUpload"
-
-const BACKEND_URL = import.meta.env.VITE_BACKEND_URL
+import SupportedPlants from "./components/SupportedPlants"
 
 function App() {
-
   return (
-    <>
-      <button onClick={()=>{fetch(BACKEND_URL).then(res=>res.json()).then(data=>console.log(data)).catch(err=>console.log(err))}}>click me</button>
-      <FileUploader/>
-    </>
+    <BrowserRouter>
+      <div className="app-shell">
+        <nav className="app-nav">
+          <Link to="/" className="nav-link">Home</Link>
+          <Link to="/supported-plants" className="nav-link">Supported Plants</Link>
+        </nav>
+        <main className="app-main">
+          <Routes>
+            <Route path="/" element={<FileUploader />} />
+            <Route path="/supported-plants" element={<SupportedPlants />} />
+          </Routes>
+        </main>
+      </div>
+    </BrowserRouter>
   )
 }
 

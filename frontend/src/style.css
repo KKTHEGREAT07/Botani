@@ -1,2 +1,143 @@
 @import "tailwindcss";
 
+/* Basic centered rounded container and small result cards */
+.uploader-outer{
+	min-height: 80vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 2rem;
+}
+
+.uploader-card{
+	width: 100%;
+	max-width: 720px;
+	background: #ffffff;
+	border-radius: 12px;
+	box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+	padding: 24px;
+	text-align: center;
+}
+
+.uploader-title{
+	font-size: 1.25rem;
+	margin-bottom: 12px;
+}
+
+.uploader-controls{
+	display:flex;
+	gap:12px;
+	align-items:center;
+	justify-content:center;
+	margin-bottom:12px;
+}
+
+.file-input{ }
+
+.btn{
+	background:#2b6cb0;
+	color:white;
+	border:none;
+	padding:8px 12px;
+	border-radius:6px;
+	cursor:pointer;
+}
+
+.upload-progress{ margin:8px 0 }
+.error{ color:#c53030 }
+
+.ml-indicator{
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+}
+
+.ml-status{
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.ml-status.checking{
+  background: #f6e05e;
+  color: #1a202c;
+}
+
+.ml-status.online{
+  background: #9ae6b4;
+  color: #2f855a;
+}
+
+.ml-status.offline{
+  background: #feb2b2;
+  color: #742a2a;
+}
+
+.result-grid{
+	display:grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap:12px;
+	margin-top:16px;
+}
+
+.result-card{
+	background:#f7fafc;
+	padding:12px;
+	border-radius:8px;
+	box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+	text-align:left;
+}
+
+.info-card{ grid-column: 1 / -1 }
+
+.app-shell{
+  min-height: 100vh;
+  background: #edf2f7;
+}
+
+.app-nav{
+  display:flex;
+  gap:1rem;
+  justify-content:center;
+  padding:1rem;
+  background:#1a202c;
+}
+
+.nav-link{
+  color:#edf2f7;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.nav-link:hover{
+  opacity:.85;
+}
+
+.app-main{
+  padding:1rem;
+}
+
+.supported-page{
+  max-width:720px;
+  margin:0 auto;
+  background:#ffffff;
+  border-radius:12px;
+  padding:24px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.supported-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+  gap:12px;
+  margin-top:16px;
+}
+
+.plant-card{
+  padding:14px;
+  border-radius:10px;
+  background:#edf2f7;
+  text-align:center;
+  font-weight:600;
+}
+
+
